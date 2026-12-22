@@ -1,0 +1,12 @@
+{
+  "_comment": "Illustrative total energies (eV) that show the workflow. They are made-up round numbers, not results for any material. Replace them with your own pw.x energies, all computed with identical settings.",
+  "title": "Illustrative OER diagram (made-up energies)",
+  "energies_ev": {
+    "slab": -10000.00,
+    "OH": -10010.285,
+    "O": -10005.10,
+    "OOH": -10014.585,
+    "H2O": -14.22,
+    "H2": -6.77
+  }
+}

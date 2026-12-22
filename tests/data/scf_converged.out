@@ -1,0 +1,32 @@
+
+     Program PWSCF v.7.3.1 starts on 22Dec2026 at 10:00:00 
+
+     number of atoms/cell      =            2
+     number of atomic types    =            2
+
+     total cpu time spent up to now is        1.2 secs
+
+     total energy              =    -331.10000000 Ry
+     estimated scf accuracy    <       0.05000000 Ry
+
+     total magnetization       =     2.10 Bohr mag/cell
+     absolute magnetization    =     2.20 Bohr mag/cell
+
+!    total energy              =    -331.12345678 Ry
+     estimated scf accuracy    <          5.6E-09 Ry
+     smearing contrib. (-TS)   =      -0.00000012 Ry
+     internal energy E=F+TS    =    -331.12345666 Ry
+
+     total magnetization       =     2.00 Bohr mag/cell
+     absolute magnetization    =     2.06 Bohr mag/cell
+
+     convergence has been achieved in  11 iterations
+
+     PWSCF        :      12.34s CPU     13.01s WALL
+
+
+   This run was terminated on:  10:00:13  22Dec2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

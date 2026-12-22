@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qe-oer-toolkit"
+version = "1.0.0"
+description = "Tested helpers for Quantum ESPRESSO slab calculations and OER free-energy analysis"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Kamran Ashraf" }]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["quantum-espresso", "dft", "dft+u", "electrocatalysis", "oxygen-evolution", "computational-chemistry"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Chemistry",
+  "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.5"]
+dev = ["pytest>=7", "matplotlib>=3.5", "ruff>=0.4"]
+
+[project.urls]
+Homepage = "https://github.com/Kamran5H/qe-oer-toolkit"
+Author = "https://kamranashraf.is-a.dev/"
+
+[project.scripts]
+qe-oer = "qe_oer.cli:main"
+
+[tool.setuptools]
+packages = ["qe_oer"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E9", "F", "B", "I"]
+ignore = ["B905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

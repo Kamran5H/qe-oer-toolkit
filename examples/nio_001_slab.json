@@ -1,0 +1,56 @@
+{
+  "_comment": "Demonstration deck: a 4-layer NiO(001) 1x1 slab with ferromagnetic Ni, DFT+U and D3. Pick your own cutoffs, k-points, U and magnetic order after convergence tests; these values are a starting point, not results.",
+  "control": {
+    "calculation": "relax",
+    "prefix": "nio001",
+    "outdir": "./scratch",
+    "pseudo_dir": "./pseudo",
+    "tprnfor": true,
+    "etot_conv_thr": 1e-4,
+    "forc_conv_thr": 1e-3
+  },
+  "system": {
+    "ibrav": 0,
+    "ecutwfc": 60.0,
+    "ecutrho": 480.0,
+    "occupations": "smearing",
+    "smearing": "gaussian",
+    "degauss": 0.01,
+    "nspin": 2,
+    "starting_magnetization": {"Ni": 0.5},
+    "vdw_corr": "dft-d3",
+    "dftd3_version": 4,
+    "assume_isolated": "2D"
+  },
+  "electrons": {
+    "conv_thr": 1e-7,
+    "mixing_beta": 0.2
+  },
+  "ions": {
+    "ion_dynamics": "bfgs"
+  },
+  "species": [
+    ["Ni", 58.6934, "Ni.pbe-spn-kjpaw_psl.1.0.0.UPF"],
+    ["O", 15.9994, "O.pbe-n-kjpaw_psl.1.0.0.UPF"]
+  ],
+  "cell_parameters": {
+    "units": "angstrom",
+    "vectors": [[2.9486, 0.0, 0.0], [0.0, 2.9486, 0.0], [0.0, 0.0, 26.255]]
+  },
+  "atomic_positions": {
+    "units": "angstrom",
+    "atoms": [
+      ["Ni", 0.0, 0.0, 0.0],
+      ["O", 1.4743, 1.4743, 0.0],
+      ["O", 0.0, 0.0, 2.085],
+      ["Ni", 1.4743, 1.4743, 2.085],
+      ["Ni", 0.0, 0.0, 4.170],
+      ["O", 1.4743, 1.4743, 4.170],
+      ["O", 0.0, 0.0, 6.255],
+      ["Ni", 1.4743, 1.4743, 6.255]
+    ]
+  },
+  "fix_below": 3.0,
+  "k_points": {"mode": "automatic", "grid": [8, 8, 1], "shift": [0, 0, 0]},
+  "hubbard": {"projector": "ortho-atomic", "U": {"Ni-3d": 6.0}}
+}

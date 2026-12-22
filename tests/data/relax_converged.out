@@ -1,0 +1,37 @@
+
+     Program PWSCF v.7.6 starts on 22Dec2026 at 11:00:00 
+
+     number of atoms/cell      =            8
+
+!    total energy              =    -2650.40000000 Ry
+     total magnetization       =     8.00 Bohr mag/cell
+     absolute magnetization    =     8.40 Bohr mag/cell
+
+     convergence has been achieved in  14 iterations
+
+     Total force =     0.020000     Total SCF correction =     0.000010
+
+     BFGS Geometry Optimization
+
+     number of scf cycles    =   1
+     number of bfgs steps    =   0
+
+!    total energy              =    -2650.41000000 Ry
+     total magnetization       =     8.00 Bohr mag/cell
+     absolute magnetization    =     8.38 Bohr mag/cell
+
+     convergence has been achieved in   9 iterations
+
+     Total force =     0.000800     Total SCF correction =     0.000005
+
+     number of scf cycles    =   2
+     number of bfgs steps    =   1
+
+     bfgs converged in   2 scf cycles and   1 bfgs steps
+     (criteria: energy <  1.0E-04 Ry, force <  1.0E-03Ry/Bohr)
+
+     End of BFGS Geometry Optimization
+
+     Final energy             =   -2650.4100000000 Ry
+
+     JOB DONE.
