@@ -10,7 +10,7 @@ It covers the routine parts of a DFT+U electrocatalysis project:
 - **Plot the free-energy diagram** at 0 V, 1.23 V and the limiting potential.
 - **Run convergence scans**: write cutoff or k-point decks and compare the energies in meV/atom.
 
-No dependencies except Python ≥ 3.9; matplotlib is optional and only used for plots.
+No dependencies except Python ≥ 3.11; matplotlib is optional and only used for plots.
 
 ![Illustrative OER free-energy diagram](examples/oer_illustrative.png)
 
@@ -126,7 +126,7 @@ python -m pip install ".[dev]"
 python -m pytest
 ```
 
-The tests cover deck generation and validation, output parsing (including time-limited and failed runs), the OER arithmetic checked by hand, the CLI and the convergence summary. They run on every push in GitHub Actions on Python 3.9 and 3.12.
+The tests cover deck generation and validation, output parsing (including time-limited and failed runs), the OER arithmetic checked by hand, the CLI and the convergence summary. They run on every push in GitHub Actions on Python 3.11 and 3.13.
 
 ## References
 

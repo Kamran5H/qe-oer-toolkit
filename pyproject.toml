@@ -9,7 +9,7 @@ description = "Tested helpers for Quantum ESPRESSO slab calculations and OER fre
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Muhammad Kamran Ashraf" }]
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 dependencies = []
 keywords = ["quantum-espresso", "dft", "dft+u", "electrocatalysis", "oxygen-evolution", "computational-chemistry"]
 classifiers = [
@@ -35,7 +35,7 @@ packages = ["qe_oer"]
 
 [tool.ruff]
 line-length = 120
-target-version = "py39"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = ["E9", "F", "B", "I"]
